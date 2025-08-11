@@ -66,7 +66,7 @@ Rainfall-Detection/ │ ├── rainfall/               # Django app │   ├
 ## 🚀 How to Run Locally
 
 1. **Clone the repository**
-```bash
+bash
 git clone https://github.com/yourusername/rainfall-detection.git
 cd rainfall-detection
 
@@ -101,9 +101,7 @@ http://127.0.0.1:8000
 
 ---
 
-🖼 Screenshots
 
-(Add screenshots of your login page, prediction page, and result page here)
 
 
 
