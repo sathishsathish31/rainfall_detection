@@ -1,0 +1,17 @@
+
+{% extends 'base2.html' %}
+{% load static %}
+{% block title %}Register{% endblock %}
+{% block content %}
+<div class="form-container" style="margin-bottom:140px;margin-bottom:140px;background:rgba(165, 247, 58, 0.9);border-color: black;border-width: 4px;border-style: solid;" >
+    <h2>Register</h2>
+    {% if error %}<p class="error">{{ error }}</p>{% endif %}
+    <form method="POST">
+        {% csrf_token %}
+        <input type="text" name="username" placeholder="Username" required>
+        <input type="password" name="password" placeholder="Password" required>
+        <button style="background:#b700ff;border-color: black;border-width: 3px;border-style: solid;color:black;"type="submit">Register</button>
+    </form>
+    <p>Already have an account? <a href="{% url 'login' %}">Login</a></p>
+</div>
+{% endblock %}

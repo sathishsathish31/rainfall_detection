@@ -1,0 +1,23 @@
+
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Rainfall Prediction{% endblock %}
+{% block content %}
+<div class="form-container"style="margin-bottom:110px;background:rgba(4, 243, 243, 0.9);border-color: black;border-width: 4px;border-style: solid;">
+    <h2>Rainfall Prediction</h2>
+    {% if error %}<p class="error">{{ error }}</p>{% endif %}
+    {% if result %}<p class="result">{{ result }}</p>{% endif %}
+    <form method="POST">
+        {% csrf_token %}
+        <input type="number" step="any" name="pressure" placeholder="Pressure" required style="border-color: black;border-width: 2px;border-style: solid;">
+        <input type="number" step="any" name="dewpoint" placeholder="Dew Point" required style="border-color: black;border-width: 2px;border-style: solid;">
+        <input type="number" step="any" name="humidity" placeholder="Humidity" required style="border-color: black;border-width: 2px;border-style: solid;">
+        <input type="number" step="any" name="cloud" placeholder="Cloud" required style="border-color: black;border-width: 2px;border-style: solid;">
+        <input type="number" step="any" name="sunshine" placeholder="Sunshine" required style="border-color: black;border-width: 2px;border-style: solid;">
+        <input type="number" step="any" name="winddirection" placeholder="Wind Direction" required style="border-color: black;border-width: 2px;border-style: solid;">
+        <input type="number" step="any" name="windspeed" placeholder="Wind Speed" required style="border-color: black;border-width: 2px;border-style: solid;">
+        <button type="submit"style="background:#b700ff;border-color: black;border-width: 3px;border-style: solid;color:black;">Predict</button>
+    </form>
+    <a href="{% url 'logout' %}">Logout</a>
+</div>
+{% endblock %}

@@ -1,0 +1,37 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}About - Rainfall Detection{% endblock %}
+
+{% block content %}
+
+<section class="about-section" >
+    <div class="container text-center" style="margin-bottom:160px;text-align:center;color:black;">
+        <h1 style="font-size: 3rem; font-weight: bold; margin-bottom: 20px;text-align:center;">About Our Rainfall Detection System</h1>
+        <p style="max-width: 800px; margin: 0 auto; font-size: 1.2rem; line-height: 1.8;">
+            Our Rainfall Detection System is a smart prediction tool built using 
+            <strong>Machine Learning</strong> and deployed with the <strong>Django Framework</strong>.  
+            It analyzes key weather parameters such as pressure, humidity, wind speed, and more 
+            to predict whether rainfall is likely to occur.
+        </p>
+
+        <div style="margin-top: 50px;color:black;">
+            <div class="card" style="display: inline-block; width: 380px; margin: 10px; background: rgba(255,255,255,0.1); border: none; border-radius: 15px; padding: 20px; color: black;border-color:rgb(0, 235, 243);border-style: solid;border-width: 2px;">
+                <h3>💡 Mission</h3>
+                <p>To provide accurate and accessible rainfall predictions to help people plan their activities and protect resources.</p>
+            </div>
+            <div class="card" style="display: inline-block; width: 380px; margin: 10px; background: rgba(255,255,255,0.1); border: none; border-radius: 15px; padding: 20px; color: black;border-color:rgb(0, 235, 243);border-style: solid;border-width: 2px;">
+                <h3>⚙ Technology</h3>
+                <p>Built with Python, Django, scikit-learn, and Random Forest Classifier for high accuracy and speed.</p>
+            </div>
+            <div class="card" style="display: inline-block; width: 380px; margin: 10px; background: rgba(255,255,255,0.1); border: none; border-radius: 15px; padding: 20px; color: black;border-color:rgb(0, 235, 243);border-style: solid;border-width: 2px;">
+                <h3>📊 Model</h3>
+                <p>Trained on weather datasets with key features: pressure, dewpoint, humidity, cloud cover, sunshine, wind direction, and wind speed.</p>
+            </div>
+        </div>
+
+        <a href="{% url 'login' %}" class="btn btn-light mt-5" style="padding: 10px 25px; font-size: 1.1rem; border-radius: 30px;text-align:center;">Back to Home</a>
+    </div>
+</section>
+
+{% endblock %}

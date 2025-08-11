@@ -1,0 +1,92 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: Arial, sans-serif;
+}
+
+.background {
+    background-image: url("static/images/img.jpeg");
+    background-size: cover;
+    background-position: center;
+    height: 100vh; /* Full screen */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.background {
+    background-color: rgba(247, 1, 1, 0.9); /* White with transparency */
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.form-container {
+    background: rgba(4, 243, 243, 0.9);
+    padding: 10px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 20px rgba(0,0,0,0.2);
+    text-align: center;
+    width: 300px;
+    margin-top: 50px;
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+   
+}
+
+input, button {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background-color: #c5fa04;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #94d93a;
+}
+
+.error {
+    color: red;
+    font-size: 14px;
+}
+
+.result {
+    color: #b700ff;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+ .card:hover{
+        background:white;
+        color:black;
+    }

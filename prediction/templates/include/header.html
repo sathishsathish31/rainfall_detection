@@ -1,0 +1,29 @@
+<header>
+    <div class="logo">
+        <strong>Rainfall Detection ⛈️</strong>
+    </div>
+    <nav>
+        <a href="{% url 'login' %}">Home</a>
+        <a href="{% url 'about' %}">About</a>
+    </nav>
+</header>
+
+<style>
+    header {
+        background: #00050aff;
+        color: white;
+        padding: 15px 30px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    header a {
+        color: white;
+        text-decoration: none;
+        margin-left: 20px;
+        font-weight: 500;
+    }
+    header a:hover {
+        text-decoration: underline;
+    }
+</style>
